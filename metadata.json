@@ -1,0 +1,6 @@
+{
+  "name": "Media Production Marketplace",
+  "description": "A premium marketplace connecting creators (photographers, videographers, editors) with clients, featuring automated booking, portfolio management, secure payments, custom admin controls, persistent chat, and AI-powered recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
